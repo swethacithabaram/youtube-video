@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css.html">
+   
+   
+</head>
+<style>
+    /* *{ 
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+ } */
+
+    .temp1,
+    .temp2,
+    .temp3, 
+    .temp5 {
+        background-color: rgb(1, 1, 10);
+        padding: 30px;
+        border: 1px solid rgb(221, 220, 220);
+    }
+
+    body {
+        height: 100vh;
+        width: 100vw;
+        display: grid;
+        grid-template-areas: 'header header'
+            'nav main'
+            'footer footer ';
+        grid-template-columns: 1.5fr 6fr;
+        grid-template-rows: 1.5fr 6fr;
+        text-align: start;
+    }
+
+    .temp1 {
+        font-size: 30px;
+        color: red;
+        grid-area: header;
+        text-align: center;
+    }
+    .navbar{
+        color: beige;
+        padding:1rem;
+    }
+    .navbar ul{
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content:space-between;
+    }
+    .navbar ul li{
+        display: inline;
+        font-size: small;
+       
+    }
+
+    img {
+        display: flex;
+        justify-content: start;
+
+
+    }
+
+    h5 {
+
+        display: inline;
+        font-style: italic;
+        color: white;
+        text-decoration: double;
+    }
+
+
+    .temp2 {
+        grid-area: nav;
+        color: gray;
+        
+     }
+     .slide{
+        
+        position: absolute;
+        transition: 0.5s ease;
+     }
+     h1{
+        color: white; 
+        text-align:right;
+        font-weight: 800;
+        pointer-events: none;
+        padding: 20px 0;
+        margin-left: 100px;
+
+        
+     }
+     ul li{
+        list-style: none;
+     }
+     ul li a{
+        color: aqua;
+        font-weight: 500;
+        padding: 5px 0;
+        display:inline-table;
+        text-transform: capitalize;
+        text-decoration: none;
+        transition: 0.2s ease-out;
+     }
+
+     ul li a i {
+        height: 70px;
+        width: 40px;
+        text-align: center;
+     }
+     input{
+        display: none;
+        visibility:hidden;
+        -webkit-appearance: none;
+
+     }
+     .toggle{
+        position: absolute;
+        height: 30px;
+        width:30px;
+        top: 20px;
+        left: 15px;
+        z-index: 1;
+        cursor: pointer;
+        border-radius: 2px;
+        background-color: gold;
+        box-shadow: 0 0 10px rgb(240, 239, 237);
+     }
+     .common{
+        position: absolute;
+        height: 2px;
+        width: 20px;
+        background-color: black;
+        border-radius: 50px;
+        transition: 0.3s ease;
+     }
+     .top_line common{
+        top: 30%;
+        left: 30%;
+        transform: translate(-50%,-50%);
+     }
+     .middle_line {
+        top: 30%;
+        left: 30%;
+        transform: translate(-50%,-50%);
+     }
+     .bottom_line common {
+        top: 30%;
+        left: 30%;
+        transform: translate(-50%,-50%);
+     }
+     
+    .temp3 {
+        grid-area: main;
+    }
+
+
+    a:visited {
+        color:rgb(195, 255, 0);
+        
+        
+   }
+   a{
+    text-decoration: none;
+   }
+
+    img {
+        
+        text-align: start;
+
+    }
+
+
+    p {
+        text-align: start;
+        color: aqua;
+       
+    }
+
+    h4 {
+        color: gold;
+
+    }
+
+    .temp4 {
+        grid-area: side;
+        color: white;
+    }
+
+    .shad {
+        color: white;
+        text-shadow: 0px 2px gray;
+        gap: 20px;
+    }
+
+
+    .temp5 {
+        grid-area: footer;
+    }
+
+    .add {
+        display: flex;
+        color: white;
+    }
+
+    .temp3 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .vdo1{
+        border: 30px;
+    }
+    .vdo2{
+        border:30px;
+
+    }
+
+
+
+</style>
+</head>
+
+<body>
+
+    <div class="temp1">
+       
+        <nav class="navbar">
+            <ul>
+               <li>  <img src="roy.jpg.png" height="100px" width="100px"></li>
+                <li>home</li>
+                 <li>profile</li>
+                  <li>vedio</li>
+                   <li>image</li>
+            </ul>
+        </nav>
+         <H2>𒆜℟OYAL ENFIELED𒆜</H2>
+        <h5>respect</h5>
+        <h5>optimism </h5>
+        <h5>yearning </h5>
+        <h5>affection </h5>
+        <h5>loyalty</h5>
+    </div>
+    <div class="temp2">
+      <label>
+        <div class="slide">
+            <input type="checkbox">
+            <div class="toggle">
+                <span class="top_line  common"></span>
+                 <span class="middle_line  common"></span>
+                 <span class="bottom_line  common"></span>
+                
+            </div>
+         
+            <h1>MENU</h1>
+            
+                 <ul>
+                    <li><a href="#"><i class="fas fa-tv"></i></a>Dashboard</li>
+                    <li><a href="#"><i class="fas fa-user"></i></a>profile</li>
+                    <li><a href="#"><i class="fas fa-gripfire"></i></a>trending</li>
+                    <li><a href="#"><i class="fas fa-comments"></i></a>Message</li>
+                    <li><a href="#"><i class="fas fa-folder"></i></a>Filemanager</li>
+                    <li><a href="#"><i class="fas fa-heart"></i></a>Saved</li>
+                    <li><a href="#"><i class="fas fa-cogs"></i></a>Settings</li>
+                 </ul>
+                 
+            </div>
+           
+        </label>
+    </div>
+
+
+    </div>
+    <div class="temp3">
+        <div class="vdo1">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/xKPerd72VHo?si=JlAkopQ0-VNyIbkf"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe><br>
+            <p>Sarge rides the updated 2025</p>
+            <p> Royal EnfieldHunter350softer</p>
+            <p>progressive shock springs, a slipper clutch, Tripper Dash,</p><br>
+            <a href="https://www.youtube.com/watch?v=xKPerd72VHo">Royal Enfeiled Hunter 350</a><br><img
+                    src="icon-removebg-preview.png" height="100px" width="200px">
+        </div>
+        <div class="vdo2">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/6cMCgd-WAZU?si=ZOFMSf_mf-pHqxsE"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe><br>
+            <p>Revised styling looks fantastic </p>
+            <p>350cc motor churns out lots of torque</p>
+            <p>Great seating comfort & ergonomics</p><br>
+            <h5><a href="https://www.youtube.com/watch?v=6cMCgd-WAZU&t=2s">RE classic 350<img
+                        src="icon-removebg-preview.png" height="100px" width="200px"></a><br></h5>
+        </div>
+        <div class="vdo3">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/DHaidrAVW_c?si=ta2iIbZpxqCdZkNl"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen> </iframe><br>
+            <p>The Parallel-Twin engine is quite refine</p>
+            <p>Brakes work really well</p>
+            <p>Good build quality</p><br>
+             <h5><a href="https://www.youtube.com/watch?v=DHaidrAVW_c&t=3s">GT 650</a><br><img
+                    src="icon-removebg-preview.png" height="100px" width="200px"></h5>
+        </div>
+        <div class="vdo4">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/1esa3zaoDg0?si=lr0L1Ct8PtqFMYDQ"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+            <P>The kerb weight weighing over 214 kgs makes it difficult to enjoy the ride. </P>
+            <P>You must have a good control and heavy bikes to ride this beast.</P>
+            <P>And coming to the mileage part, t 27-28 kmpl but actually get like 18-22 kmpl.</P><br>
+              <h5><a href="https://www.youtube.com/watch?v=1esa3zaoDg0">GT 650 NEW</a><br><img src="icon-removebg-preview.png"
+                    height="100px" width="200px"></h5>
+        </div>
+        <div class="vdo5">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/cQRFvFQwr3E?si=aK2eEjkQrjgGHtco"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+            <p>The price of Royal Enfield Hunter 350 in India starts at Rs. </p>
+            <p>1,49,900 and goes upto Rs. 1,81,750.</p>
+            <p>Price: Royal Enfield Hunter 350 price for its varian</p><br>
+            <h5><a href="https://www.youtube.com/watch?v=cQRFvFQwr3E">RE HUNTER</a><br>
+                <img src="icon-removebg-preview.png" height="100px" width="200px">
+            </h5>
+        </div>
+        <div class="vdo6">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/nTWLS8AEEuk?si=yRCMzdOSRzt-X4CF"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+            <p>Check the official Royal Enfield website for upcoming events and training programs.</p>
+            <p>Contact your local Royal Enfield dealership for information on training opportunities.</p>
+            <p>Explore online forums and communities dedicated to Royal Enfield motorcycles for user experiences and
+                recommendations</p><br>
+                 <h5><a href="https://www.youtube.com/watch?v=nTWLS8AEEuk">Road training"></a><br>
+                <img src="icon-removebg-preview.png" height="100px" width="200px">
+            </h5>
+        </div>
+
+        <div class="vdo7">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/b_7jReyCRq8?si=YGI7GGOPdxJ17w-c"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+         <p>Royal Enfield doesn't explicitly detail specific Hunter 350 training programs.</p>
+            <p>their general training programs are applicable to all Royal Enfield models.</p>
+            <p>The Hunter 350 is often recommended as a good starting point for new riders due to making it suitable for
+                learning.</p><br>
+                 <a href="https://www.youtube.com/watch?v=b_7jReyCRq8&t=3s">Hunter rock
+                <img src="icon-removebg-preview.png" height="100px" width="200px"></a>
+        </div>
+   
+
+        <div class="vdo8">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/Pk4XhGqbSow?si=KxjmC5AQqgCzk7hp"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+            <p> RE (restricted to learner approved motorcycles) licence. </p>
+            <p> RE(unrestricted — may ride any motorcycle) New riders are required to complete </p>
+            <p> stages of training and assessment to obtain an unrestricted, R motorcycle </p><br>
+             <h5><a href="https://www.youtube.com/watch?v=Pk4XhGqbSow">Motor cycle</a>
+                <img src="icon-removebg-preview.png" height="100px" width="200px">
+            </h5>
+        </div>
+
+        <div class="vdo9">
+
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/3ROYo0OP89I?si=J2ot1MxkWBKnhFgW"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+            <p>The Parallel-Twin engine is quite refined</p>
+            <p>Brakes work really well</p>
+            <p>Good build quality</p>
+             <h5><a href="https://www.youtube.com/watch?v=3ROYo0OP89I&t=2s">GT650 Bs7</a>
+                <img src="icon-removebg-preview.png" height="100px" width="200px">
+            </h5>
+
+        </div>
+        <div class="vdo10">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/IA8Ux-PS-XQ?si=DLjlj7Ui3akazhzg"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+
+            <p>This is a specific color option for the Classic 350, belonging to the "Dark Series". </p>
+            <p>The Dark Stealth Black color is a popular choice </p>
+            <p>among Royal Enfield buyers due to its timeless and sophisticated look. </p><br>
+             <h5><a href="https://www.youtube.com/watch?v=IA8Ux-PS-XQ"> Dark Black</a><img
+                    src="icon-removebg-preview.png" height="100px" width="200px"></h5>
+
+        </div>
+
+        <div class="vdo11">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/v6bXoigOf7w?si=T2nkOF16qI1Z63UP"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+            <p>Iconic vintage-inspired design featuring a modern stealth black finish for a bold and understated look.
+            </p>
+            <p>Equipped with a reliable and responsive engine, providing ample power for a thrilling riding experience.
+            </p>
+            <p>Ergonomically designed seat and handlebars ensure comfort during long rides.</p><br>
+            <h5><a href="https://www.youtube.com/watch?v=v6bXoigOf7w">Classic Bs7</a><img
+                    src="icon-removebg-preview.png" height="100px" width="200px"></h5>
+        </div>
+        <div class="vdo12">
+            <iframe width="300" height="315" src="https://www.youtube.com/embed/VdKo1At3u2s?si=Ne3v_ahdbPMcM3YS"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+    
+            <p>ntroducing the Classic 350 Dark Stealth Black epitomizes elegance and power. understated stealth black
+                finish/</p>
+            <p> Royal Enfield’s iconic motorcycle boasts a sleek and</p>
+            <p>design with contemporary aesthetics. </p><br>
+             <h5><a href="https://www.youtube.com/watch?v=VdKo1At3u2s">Royal 500</a><img src="icon-removebg-preview.png"
+                    height="100px" width="200px"></h5>
+
+        </div>
+
+    </div>
+
+    <div class="temp5">
+        <div class="add">
+            <img src="wh.jpg" height="50px" width="50px">
+            <img src="inss-removebg-preview.png" height="50px" width="50px">
+            <img src="face-removebg-preview.png" height="50px" width="50px">
+            contact no:<br>
+            Website:www.http.royal.enfiled<br>
+            gmail:royal Enfeiled@gmail.com
+        </div>
+
+        </h3>
+    </div>
+</body>
+
+</html>
